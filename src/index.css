@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Inter", sans-serif;
+  
+  --color-bg: #09090b;
+  --color-card: #18181b;
+  --color-border: #27272a;
+  --color-accent: #3b82f6;
+  --color-text-dim: #a1a1aa;
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-white antialiased selection:bg-accent selection:text-white;
+  }
+}
+
+@layer components {
+  .bento-card {
+    @apply bg-card border border-border rounded-[20px] p-6 transition-colors duration-300 hover:border-accent relative overflow-hidden;
+  }
+  
+  .bento-btn {
+    @apply bg-white text-bg px-6 py-3 rounded-full font-semibold text-sm transition-transform active:scale-95;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
